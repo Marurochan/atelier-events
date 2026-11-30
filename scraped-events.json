@@ -1,126 +1,16 @@
 {
   "source": "amsterdam-art-agenda (weekly GitHub Action)",
-  "generatedAt": "2026-11-23",
+  "generatedAt": "2026-11-30",
   "events": [
     {
-      "id": "scr-w139-para-siting-issue-01-dea",
-      "title": "Para-siting: Issue 01: Death / العدد الأول: الموت",
+      "id": "scr-oude-kerk-kinderspeurtocht-in-de-o",
+      "title": "Kinderspeurtocht in de Oude Kerk",
       "artist": null,
-      "venue": "W139",
-      "loc": "Amsterdam",
-      "type": "exhibition",
-      "date": "2026-11-23",
-      "url": "https://w139.nl/event/para-siting-issue-01-death-%d8%a7%d9%84%d8%b9%d8%af%d8%af-%d8%a7%d9%84%d8%a3%d9%88%d9%84-%d8%a7%d9%84%d9%85%d9%88%d8%aa/"
-    },
-    {
-      "id": "scr-hartwig-proxy-full-moon-frost-moon",
-      "title": "Full Moon - Frost Moon",
-      "artist": null,
-      "venue": "Hartwig Proxy",
-      "loc": "Amsterdam",
-      "type": "exhibition",
-      "date": "2026-11-24",
-      "url": "https://www.hartwigproxy.nl/programme/full-moon-screening-guillaume-dustan"
-    },
-    {
-      "id": "scr-w139-fantastical-cataloguing",
-      "title": "Fantastical Cataloguing Workshop with Dark and Stormy #1",
-      "artist": null,
-      "venue": "W139",
+      "venue": "Oude Kerk",
       "loc": "Amsterdam",
       "type": "event",
-      "date": "2026-11-25",
-      "url": "https://w139.nl/event/fantastical-cataloguing-workshop-with-dark-and-stormy-1/"
-    },
-    {
-      "id": "scr-in-debt-portfolio-night-willem-d",
-      "title": "Portfolio night: Willem de Kooning",
-      "artist": null,
-      "venue": "In Debt",
-      "loc": "Amsterdam",
-      "type": "event",
-      "date": "2026-11-26",
-      "url": "https://indebt.info/#2026-11-26-willem-de-kooning"
-    },
-    {
-      "id": "scr-raam-art-space-meeus-van-dis-this-is-no",
-      "title": "MEEUS VAN DIS - THIS IS NOT A CRISIS",
-      "artist": "Meeus van Dis",
-      "venue": "RAAM Art Space",
-      "loc": "Amsterdam",
-      "type": "exhibition",
-      "date": "2026-11-27",
-      "url": "https://www.raamartspace.com/exhibitions/meeus-van-dis"
-    },
-    {
-      "id": "scr-w139-issue-01-death-al-talsam",
-      "title": "Issue 01: Death / العدد الأول: الموت: Al Talsam: A talisman making workshop",
-      "artist": null,
-      "venue": "W139",
-      "loc": "Amsterdam",
-      "type": "event",
-      "date": "2026-11-27",
-      "url": "https://w139.nl/event/issue-01-death-%d8%a7%d9%84%d8%b9%d8%af%d8%af-%d8%a7%d9%84%d8%a3%d9%88%d9%84-%d8%a7%d9%84%d9%85%d9%88%d8%aa-al-talsam-a-talisman-making-workshop/"
-    },
-    {
-      "id": "scr-hartwig-proxy-architecture-tour-van-ee",
-      "title": "Architecture Tour - Van Eesteren Museum x Hartwig Art Foundation",
-      "artist": null,
-      "venue": "Hartwig Proxy",
-      "loc": "Amsterdam",
-      "type": "event",
-      "date": "2026-11-28",
-      "url": "https://www.hartwigproxy.nl/programme/architecture-tour-van-eesteren-museum-x-hartwig-art-foundation-copy"
-    },
-    {
-      "id": "scr-stedelijk-museum-common-practice-collabor",
-      "title": "Common Practice Collaborations in Art and Design",
-      "artist": null,
-      "venue": "Stedelijk Museum",
-      "loc": "Amsterdam",
-      "type": "exhibition",
-      "date": "2026-11-28",
-      "url": "https://www.stedelijk.nl/en/exhibitions/common-practice-2"
-    },
-    {
-      "id": "scr-no-limits-art-ca-workshop-practical-witch",
-      "title": "Workshop Practical Witchcraft – the basics",
-      "artist": null,
-      "venue": "No Limits Art Castle",
-      "loc": "Amsterdam",
-      "type": "event",
-      "date": "2026-11-28",
-      "url": "https://no-limits-art-castle.tickable.nl/workshop-witchcraft-for-beginners-by-avery-oldershaw-2"
-    },
-    {
-      "id": "scr-w139-tour-and-talk-dan-walwin",
-      "title": "Tour and Talk: Dan Walwin",
-      "artist": "Dan Walwin",
-      "venue": "W139",
-      "loc": "Amsterdam",
-      "type": "event",
-      "date": "2026-11-28",
-      "url": "https://w139.nl/event/guided-tour-and-artist-talk-dan-walwin/"
-    },
-    {
-      "id": "scr-dudokdegroot-marjolein-blom-poemes-fa",
-      "title": "Marjolein Blom | Poèmes Fabuleux",
-      "artist": "Marjolein Blom",
-      "venue": "dudokdegroot",
-      "loc": "Amsterdam",
-      "type": "exhibition",
-      "date": "2026-11-28",
-      "url": "https://www.dudokdegroot.nl/tentoonstellingen/marjolein-blom-pomes-fabuleux"
-    },
-    {
-      "id": "scr-hartwig-proxy-sampler-pulled-thread-ma",
-      "title": "Sampler – pulled thread - Masaki Komoto",
-      "artist": "Masaki Komoto",
-      "venue": "Hartwig Proxy",
-      "loc": "Amsterdam",
-      "type": "exhibition",
-      "date": "2026-11-29",
-      "url": "https://www.hartwigproxy.nl/programme/proxy-x-textile-initiative-masaki-komoto"
+      "date": "2026-12-01",
+      "url": "https://www.oudekerk.nl/nu-te-zien/evenementen/kinderspeurtocht-in-de-oude-kerk/48551"
     },
     {
       "id": "scr-arti-et-amicitia-i-m-wendela-gevers-deyno",
@@ -138,7 +28,7 @@
       "artist": "Sara Plusplus",
       "venue": "Oude Kerk",
       "loc": "Amsterdam",
-      "type": "event",
+      "type": "exhibition",
       "date": "2026-12-04",
       "url": "https://www.oudekerk.nl/nu-te-zien/evenementen/silence-74-sara-plusplus/45862"
     },
@@ -153,7 +43,7 @@
       "url": "https://indebt.info/#2026-12-04-dirty-art-department"
     },
     {
-      "id": "scr-w139-fantastical-cataloguingx",
+      "id": "scr-w139-fantastical-cataloguing",
       "title": "Fantastical Cataloguing Workshop with Dark and Stormy #2",
       "artist": null,
       "venue": "W139",
@@ -183,9 +73,19 @@
       "url": "https://www.deappel.nl/nl/archive/events/1371-curatorial-open-collective-curatorial-practice"
     },
     {
+      "id": "scr-galerie-bart-un-fixed",
+      "title": "(Un)fixed",
+      "artist": null,
+      "venue": "Galerie Bart",
+      "loc": "Amsterdam",
+      "type": "exhibition",
+      "date": "2026-12-04",
+      "url": "https://www.galeriebart.nl/exhibitions/31-un-fixed-with-works-by-isabel-ruigrok-nanne-van-schie/"
+    },
+    {
       "id": "scr-hartwig-proxy-clothing-transformation",
       "title": "Clothing Transformation Workshop - Tenant of Culture",
-      "artist": "Tenant of Culture",
+      "artist": null,
       "venue": "Hartwig Proxy",
       "loc": "Amsterdam",
       "type": "event",
@@ -201,6 +101,26 @@
       "type": "exhibition",
       "date": "2026-12-05",
       "url": "https://arti.nl/agenda/05-12-2026/de-salon-2026"
+    },
+    {
+      "id": "scr-hartwig-proxy-giftwrap-gluhwein",
+      "title": "Giftwrap & Glühwein",
+      "artist": null,
+      "venue": "Hartwig Proxy",
+      "loc": "Amsterdam",
+      "type": "event",
+      "date": "2026-12-06",
+      "url": "https://www.hartwigproxy.nl/programme/giftwrap-gluhwein"
+    },
+    {
+      "id": "scr-arti-et-amicitia-de-kunstenaar-uitgelicht",
+      "title": "De Kunstenaar Uitgelicht: Josje Crince Le Roy",
+      "artist": "Josje Crince Le Roy",
+      "venue": "Arti et Amicitiae",
+      "loc": "Amsterdam",
+      "type": "exhibition",
+      "date": "2026-12-07",
+      "url": "https://arti.nl/agenda/07-12-2026/de-kunstenaar-uitgelicht-josje-crince-le-roy"
     },
     {
       "id": "scr-arti-et-amicitia-kleinkunst-en-cabaretavo",
@@ -263,6 +183,26 @@
       "url": "https://www.galeriefontana.com/agenda#art-antwerp-2026"
     },
     {
+      "id": "scr-de-appel-archive-hours-rfid-reade",
+      "title": "Archive Hours: RFID-reader in de Appel Archive",
+      "artist": null,
+      "venue": "De Appel",
+      "loc": "Amsterdam",
+      "type": "event",
+      "date": "2026-12-10",
+      "url": "https://www.deappel.nl/nl/archive/events/1372-archive-hours-rfid-reader-in-de-appel-archive"
+    },
+    {
+      "id": "scr-hartwig-proxy-gingerbread-competitionx",
+      "title": "Gingerbread Competition 2026: Award Ceremony",
+      "artist": null,
+      "venue": "Hartwig Proxy",
+      "loc": "Amsterdam",
+      "type": "event",
+      "date": "2026-12-10",
+      "url": "https://www.hartwigproxy.nl/programme/gingerbread-competition-award-ceremony"
+    },
+    {
       "id": "scr-arti-et-amicitia-opera-meets-pop-jazz",
       "title": "Opera Meets Pop & Jazz",
       "artist": null,
@@ -283,6 +223,26 @@
       "url": "https://www.deappel.nl/nl/archive/events/1355-subversive-film-an-exercise-in-assembling"
     },
     {
+      "id": "scr-hartwig-proxy-city-bird-walk-joris-bui",
+      "title": "City Bird Walk - Joris Buis",
+      "artist": "Joris Buis",
+      "venue": "Hartwig Proxy",
+      "loc": "Amsterdam",
+      "type": "event",
+      "date": "2026-12-12",
+      "url": "https://www.hartwigproxy.nl/programme/city-bird-walk"
+    },
+    {
+      "id": "scr-hartwig-proxy-predators-prey-and-the-u",
+      "title": "Predators, prey and the urban environment - Emily Burdfield-Steel",
+      "artist": "Emily Burdfield-Steel",
+      "venue": "Hartwig Proxy",
+      "loc": "Amsterdam",
+      "type": "event",
+      "date": "2026-12-12",
+      "url": "https://www.hartwigproxy.nl/programme/predators-prey-and-the-urban-environment"
+    },
+    {
       "id": "scr-arti-et-amicitia-pianoles-justus-van-oel",
       "title": "Pianoles | Justus van Oel",
       "artist": "Justus van Oel",
@@ -301,6 +261,16 @@
       "type": "event",
       "date": "2026-12-13",
       "url": "https://w139.nl/event/guided-tour-and-artist-talk-michelle-chang-qin/"
+    },
+    {
+      "id": "scr-hartwig-proxy-on-where-we-are-rene-boe",
+      "title": "On where we are - René Boer",
+      "artist": "René Boer",
+      "venue": "Hartwig Proxy",
+      "loc": "Amsterdam",
+      "type": "event",
+      "date": "2026-12-13",
+      "url": "https://www.hartwigproxy.nl/programme/on-where-we-are-rene-boer"
     },
     {
       "id": "scr-arti-et-amicitia-rindu-mundus-imaginalis",
@@ -333,7 +303,7 @@
       "url": "https://www.deappel.nl/nl/archive/events/1370-caregiving-rumbles-dai-friends-amp-alumni-performance-night-and-fundraiser"
     },
     {
-      "id": "scr-w139-fantastical-cataloguingxx",
+      "id": "scr-w139-fantastical-cataloguingx",
       "title": "Fantastical Cataloguing Workshop with Dark and Stormy #3",
       "artist": null,
       "venue": "W139",
@@ -354,7 +324,7 @@
     },
     {
       "id": "scr-arti-et-amicitia-drama-work-in-progress-d",
-      "title": "DRAMA (work-in-progress)| De Warme Winkel",
+      "title": "DRAMA (work-in-progress) | De Warme Winkel",
       "artist": null,
       "venue": "Arti et Amicitiae",
       "loc": "Amsterdam",
@@ -363,14 +333,64 @@
       "url": "https://arti.nl/agenda/17-12-2026/drama-work-in-progress-de-warme-winkel"
     },
     {
+      "id": "scr-oude-kerk-maak-een-afdruk-van-de-o",
+      "title": "Maak een afdruk van de Oude Kerk",
+      "artist": null,
+      "venue": "Oude Kerk",
+      "loc": "Amsterdam",
+      "type": "event",
+      "date": "2026-12-19",
+      "url": "https://www.oudekerk.nl/nu-te-zien/evenementen/krijtafdrukken-maken/48574"
+    },
+    {
+      "id": "scr-hartwig-proxy-stamppot-supper-group-si",
+      "title": "Stamppot supper & group singing - Sankrit Kulmanochawong & Ivan Cheng",
+      "artist": null,
+      "venue": "Hartwig Proxy",
+      "loc": "Amsterdam",
+      "type": "event",
+      "date": "2026-12-19",
+      "url": "https://www.hartwigproxy.nl/programme/stamppot-supper-group-singing"
+    },
+    {
+      "id": "scr-hartwig-proxy-proxy-plays-3-inugami-sh",
+      "title": "Proxy Plays 3 - Inugami (Shūji Terayama)",
+      "artist": null,
+      "venue": "Hartwig Proxy",
+      "loc": "Amsterdam",
+      "type": "event",
+      "date": "2026-12-19",
+      "url": "https://www.hartwigproxy.nl/programme/proxy-plays-3"
+    },
+    {
       "id": "scr-arti-et-amicitia-drama-work-in-progress-dx",
-      "title": "DRAMA (work-in-progress)| De Warme Winkel",
+      "title": "DRAMA (work-in-progress) | De Warme Winkel",
       "artist": null,
       "venue": "Arti et Amicitiae",
       "loc": "Amsterdam",
       "type": "event",
       "date": "2026-12-20",
       "url": "https://arti.nl/agenda/20-12-2026/drama-work-in-progress-de-warme-winkel"
+    },
+    {
+      "id": "scr-hartwig-proxy-book-launch-bai-cu-dios",
+      "title": "Book launch: Bai Cu Dios Mi Yiu - Ayra A. Kip",
+      "artist": "Ayra A. Kip",
+      "venue": "Hartwig Proxy",
+      "loc": "Amsterdam",
+      "type": "event",
+      "date": "2026-12-20",
+      "url": "https://www.hartwigproxy.nl/programme/bai-cu-dios-mi-yiu-by-ayra-a-kip"
+    },
+    {
+      "id": "scr-oude-kerk-klankwandeling-orgelmuzi",
+      "title": "Klankwandeling: orgelmuziek tijdens de feestdagen",
+      "artist": null,
+      "venue": "Oude Kerk",
+      "loc": "Amsterdam",
+      "type": "event",
+      "date": "2026-12-23",
+      "url": "https://www.oudekerk.nl/nu-te-zien/evenementen/klankwandeling/48615"
     },
     {
       "id": "scr-w139-junk-food-noodpakket-wor",
@@ -393,6 +413,16 @@
       "url": "https://w139.nl/event/guided-tour-and-artist-talk-andoni-zamora/"
     },
     {
+      "id": "scr-brandt-gallery-jan-kuhlemeier",
+      "title": "Jan Kuhlemeier",
+      "artist": "Jan Kuhlemeier",
+      "venue": "Brandt Gallery",
+      "loc": "Amsterdam",
+      "type": "exhibition",
+      "date": "2027-01-16",
+      "url": "https://brandtgallery.com/exhibitions/139-jan-kuhlemeier/"
+    },
+    {
       "id": "scr-arti-et-amicitia-arti-shuffle-jonge-music",
       "title": "Arti Shuffle Jonge Musici: Gaia Szames & Lóránt Illyés",
       "artist": null,
@@ -413,6 +443,16 @@
       "url": "https://w139.nl/event/dark-and-stormy-issue-9-launch-party/"
     },
     {
+      "id": "scr-grimm-liza-jo-eilers",
+      "title": "Liza Jo Eilers",
+      "artist": "Liza Jo Eilers",
+      "venue": "GRIMM",
+      "loc": "Amsterdam",
+      "type": "exhibition",
+      "date": "2027-01-22",
+      "url": "https://grimmgallery.com/exhibitions/388-liza-jo-eilers/"
+    },
+    {
       "id": "scr-gallery-vriend-v-sam-andrea-feed-the-worl",
       "title": "Sam Andrea - FEED THE WORLD",
       "artist": "Sam Andrea",
@@ -421,6 +461,16 @@
       "type": "exhibition",
       "date": "2027-01-29",
       "url": "https://vanbavinkgallery.com/exhibitions/sam-andrea-feed-the-world"
+    },
+    {
+      "id": "scr-hartwig-proxy-proxy-kitchen-a-culinary",
+      "title": "Proxy Kitchen: A culinary journey along the Eurasian spice routes - Chefs Damian D’Silva, Elisha Linders & Marc Tierolf",
+      "artist": null,
+      "venue": "Hartwig Proxy",
+      "loc": "Amsterdam",
+      "type": "event",
+      "date": "2027-01-29",
+      "url": "https://www.hartwigproxy.nl/programme/proxy-kitchen-a-culinary-journey-along-the-eurasian-spice-routes"
     },
     {
       "id": "scr-w139-tour-and-talk-bin-koh",
@@ -479,7 +529,7 @@
       "venue": "Stedelijk Museum",
       "loc": "Amsterdam",
       "type": "exhibition",
-      "date": "2027-03-19",
+      "date": "2027-03-18",
       "url": "https://www.stedelijk.nl/en/exhibitions/abn-amro-kunstprijs-2026-en"
     },
     {
@@ -491,6 +541,16 @@
       "type": "exhibition",
       "date": "2027-03-27",
       "url": "https://www.stedelijk.nl/en/exhibitions/ibrahim-mahama-en"
+    },
+    {
+      "id": "scr-stedelijk-museum-becoming-marc-chagall",
+      "title": "Becoming Marc Chagall",
+      "artist": "Marc Chagall",
+      "venue": "Stedelijk Museum",
+      "loc": "Amsterdam",
+      "type": "exhibition",
+      "date": "2027-05-15",
+      "url": "https://www.stedelijk.nl/en/exhibitions/marc-chagall-en"
     },
     {
       "id": "scr-arti-et-amicitia-arti-shuffle-jonge-musicx",
