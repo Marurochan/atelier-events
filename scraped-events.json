@@ -1,147 +1,7 @@
 {
   "source": "amsterdam-art-agenda (weekly GitHub Action)",
-  "generatedAt": "2026-12-07",
+  "generatedAt": "2026-12-14",
   "events": [
-    {
-      "id": "scr-gallery-vriend-v-art-antwerp",
-      "title": "Art Antwerp",
-      "artist": null,
-      "venue": "Gallery Vriend van Bavink",
-      "loc": "Antwerpen",
-      "type": "fair",
-      "date": "2026-12-10",
-      "url": "https://vanbavinkgallery.com/exhibitions/art-antwerp"
-    },
-    {
-      "id": "scr-w139-al-jinaza-de-uitvaart",
-      "title": "Al Jinaza: de uitvaart",
-      "artist": null,
-      "venue": "W139",
-      "loc": "Amsterdam",
-      "type": "exhibition",
-      "date": "2026-12-10",
-      "url": "https://w139.nl/event/issue-01-death-%d8%a7%d9%84%d8%b9%d8%af%d8%af-%d8%a7%d9%84%d8%a3%d9%88%d9%84-%d8%a7%d9%84%d9%85%d9%88%d8%aa-al-jinaza-the-closing-funeral/"
-    },
-    {
-      "id": "scr-cbk-zuidoost-local-heroes",
-      "title": "Local Heroes",
-      "artist": null,
-      "venue": "CBK Zuidoost",
-      "loc": "Amsterdam",
-      "type": "exhibition",
-      "date": "2026-12-10",
-      "url": "https://www.cbkzuidoost.nl/tentoonstellingen/nu-en-verwacht/localheroes/"
-    },
-    {
-      "id": "scr-galerie-fontana-art-antwerp-2026",
-      "title": "ART ANTWERP 2026",
-      "artist": null,
-      "venue": "Galerie Fontana",
-      "loc": "Amsterdam",
-      "type": "fair",
-      "date": "2026-12-10",
-      "url": "https://www.galeriefontana.com/agenda#art-antwerp-2026"
-    },
-    {
-      "id": "scr-de-appel-archive-hours-rfid-reade",
-      "title": "Archive Hours: RFID-reader in de Appel Archive",
-      "artist": null,
-      "venue": "de Appel",
-      "loc": "Amsterdam",
-      "type": "event",
-      "date": "2026-12-10",
-      "url": "https://www.deappel.nl/nl/archive/events/1372-archive-hours-rfid-reader-in-de-appel-archive"
-    },
-    {
-      "id": "scr-hartwig-proxy-gingerbread-competition",
-      "title": "Gingerbread Competition 2026: Award Ceremony",
-      "artist": null,
-      "venue": "Hartwig Proxy",
-      "loc": "Amsterdam",
-      "type": "event",
-      "date": "2026-12-10",
-      "url": "https://www.hartwigproxy.nl/programme/gingerbread-competition-award-ceremony"
-    },
-    {
-      "id": "scr-hartwig-proxy-gingerbread-competitionx",
-      "title": "Gingerbread Competition 2026: Public Programme",
-      "artist": null,
-      "venue": "Hartwig Proxy",
-      "loc": "Amsterdam",
-      "type": "event",
-      "date": "2026-12-10",
-      "url": "https://www.hartwigproxy.nl/programme/gingerbread-competition-public-programme"
-    },
-    {
-      "id": "scr-andriesse-eyck-art-antwerp-2026",
-      "title": "Art Antwerp 2026",
-      "artist": null,
-      "venue": "andriesse~eyck",
-      "loc": "Amsterdam",
-      "type": "fair",
-      "date": "2026-12-10",
-      "url": "https://www.andriesse-eyck.com/exhibitions/117"
-    },
-    {
-      "id": "scr-no-man-s-art-gal-art-antwerp-2026",
-      "title": "Art Antwerp 2026",
-      "artist": null,
-      "venue": "No Man's Art Gallery",
-      "loc": "Amsterdam",
-      "type": "fair",
-      "date": "2026-12-10",
-      "url": "https://www.nomansart.com/exhibitions-3/nap-2026-8kymn"
-    },
-    {
-      "id": "scr-de-appel-subversive-film-an-exerc",
-      "title": "Subversive Film: An Exercise in Assembling",
-      "artist": null,
-      "venue": "de Appel",
-      "loc": "Amsterdam",
-      "type": "event",
-      "date": "2026-12-12",
-      "url": "https://www.deappel.nl/nl/archive/events/1355-subversive-film-an-exercise-in-assembling"
-    },
-    {
-      "id": "scr-hartwig-proxy-predators-prey-and-the-u",
-      "title": "Predators, prey and the urban environment - Emily Burdfield-Steel",
-      "artist": "Emily Burdfield-Steel",
-      "venue": "Hartwig Proxy",
-      "loc": "Amsterdam",
-      "type": "event",
-      "date": "2026-12-12",
-      "url": "https://www.hartwigproxy.nl/programme/predators-prey-and-the-urban-environment"
-    },
-    {
-      "id": "scr-w139-maybe-a-song",
-      "title": "Maybe a Song",
-      "artist": null,
-      "venue": "W139",
-      "loc": "Amsterdam",
-      "type": "exhibition",
-      "date": "2026-12-12",
-      "url": "https://w139.nl/event/maybe-a-song/"
-    },
-    {
-      "id": "scr-w139-tour-and-talk-michelle-c",
-      "title": "Tour and Talk: Michelle Chang Qin & Dan Walwin",
-      "artist": null,
-      "venue": "W139",
-      "loc": "Amsterdam",
-      "type": "event",
-      "date": "2026-12-13",
-      "url": "https://w139.nl/event/guided-tour-and-artist-talk-michelle-chang-qin/"
-    },
-    {
-      "id": "scr-hartwig-proxy-on-where-we-are-rene-boe",
-      "title": "On where we are - René Boer",
-      "artist": "René Boer",
-      "venue": "Hartwig Proxy",
-      "loc": "Amsterdam",
-      "type": "event",
-      "date": "2026-12-13",
-      "url": "https://www.hartwigproxy.nl/programme/on-where-we-are-rene-boer"
-    },
     {
       "id": "scr-arti-et-amicitia-rindu-mundus-imaginalis",
       "title": "Rindu Mundus Imaginalis de geografie van het verlangen",
@@ -183,6 +43,16 @@
       "url": "https://w139.nl/event/fantastical-cataloguing-workshop-with-dark-and-stormy-3/"
     },
     {
+      "id": "scr-bildhalle-artist-first-the-image-u",
+      "title": "Artist First! – The Image Undone",
+      "artist": null,
+      "venue": "Bildhalle",
+      "loc": "Amsterdam",
+      "type": "exhibition",
+      "date": "2026-12-17",
+      "url": "https://www.bildhalle.ch/exhibitions/122-artist-first-the-image-undone-hart-museum-amsterdam/overview/"
+    },
+    {
       "id": "scr-w139-the-fifth-fire-rollenspe",
       "title": "The Fifth Fire: rollenspel",
       "artist": null,
@@ -211,6 +81,16 @@
       "type": "exhibition",
       "date": "2026-12-17",
       "url": "https://w139.nl/event/para-siting-sore-spots/"
+    },
+    {
+      "id": "scr-oude-kerk-wintervakantie-in-de-oud",
+      "title": "Wintervakantie in de Oude Kerk",
+      "artist": null,
+      "venue": "Oude Kerk",
+      "loc": "Amsterdam",
+      "type": "event",
+      "date": "2026-12-19",
+      "url": "https://www.oudekerk.nl/nu-te-zien/evenementen/wintervakantie-in-de-oude-kerk/48983"
     },
     {
       "id": "scr-oude-kerk-maak-een-afdruk-van-de-o",
@@ -278,7 +158,7 @@
       "artist": null,
       "venue": "Arti et Amicitiae",
       "loc": "Amsterdam",
-      "type": "event",
+      "type": "exhibition",
       "date": "2027-01-04",
       "url": "https://arti.nl/agenda/04-01-2027/dansen-van-geluk"
     },
@@ -363,6 +243,16 @@
       "url": "https://vanbavinkgallery.com/exhibitions/sam-andrea-feed-the-world"
     },
     {
+      "id": "scr-loods6-amsterdam-ceramics-2027",
+      "title": "AMSTERDAM CERAMICS 2027",
+      "artist": null,
+      "venue": "Loods6",
+      "loc": "Amsterdam",
+      "type": "fair",
+      "date": "2027-01-30",
+      "url": "https://www.loods6.nl/agenda/amsterdam-ceramics-2027"
+    },
+    {
       "id": "scr-w139-tour-and-talk-bin-koh",
       "title": "Tour and Talk: Bin Koh",
       "artist": null,
@@ -374,7 +264,7 @@
     },
     {
       "id": "scr-sac-art-amsterda-place-tribute-to-sanjeev",
-      "title": "Place: Tribute to Sanjeev Sinha, His Work and the Project Art & World Peace",
+      "title": "‘Place: Tribute to Sanjeev Sinha, His Work and the Project Art & World Peace’",
       "artist": null,
       "venue": "SAC Art Amsterdam",
       "loc": "Amsterdam",
@@ -411,6 +301,16 @@
       "type": "event",
       "date": "2027-02-11",
       "url": "https://www.artsciencegallery.nl/event/the-future-is-now-symposium/"
+    },
+    {
+      "id": "scr-akinci-zbigniew-rogalski-clarin",
+      "title": "Zbigniew Rogalski & Clarinde Wesselink",
+      "artist": null,
+      "venue": "AKINCI",
+      "loc": "Amsterdam",
+      "type": "exhibition",
+      "date": "2027-02-12",
+      "url": "https://akinci.nl/exhibitions/#zbigniew-rogalski-clarinde-wesselink"
     },
     {
       "id": "scr-raam-art-space-artbruut-x-raam-art-spac",
@@ -461,6 +361,16 @@
       "type": "exhibition",
       "date": "2027-03-18",
       "url": "https://www.stedelijk.nl/en/exhibitions/abn-amro-kunstprijs-2026-en"
+    },
+    {
+      "id": "scr-akinci-marie-claire-messouma-ma",
+      "title": "Marie-Claire Messouma Manlanbien",
+      "artist": "Marie-Claire Messouma Manlanbien",
+      "venue": "AKINCI",
+      "loc": "Amsterdam",
+      "type": "exhibition",
+      "date": "2027-03-26",
+      "url": "https://akinci.nl/exhibitions/#marie-claire-messouma-manlanbien"
     },
     {
       "id": "scr-stedelijk-museum-ibrahim-mahama-zilijifa",
